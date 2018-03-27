@@ -1,3 +1,5 @@
+![hashmonster](https://www.hashmonster.io/images/hashmonster.png)
+
 ![stable earnings](https://www.hashmonster.io/images/stableup.png)
 
 `Hashmonster will give you Stable Earnings Daily Unlike our competition who gives unstable earnings.`
@@ -13,6 +15,7 @@
 ![proteam](https://www.hashmonster.io/images/proteam.png)
 
 `We are doing Crypto Mining Since 2013,Hashmonster Team are Experience and all Staffs are well Trained.`
+
 
 See our Roadmap
 ![roadmap](https://www.hashmonster.io/images/roadtomoon.jpg)
