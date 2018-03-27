@@ -34,3 +34,10 @@
 
 See our Roadmap
 ![roadmap](https://www.hashmonster.io/images/roadtomoon.jpg)
+
+for more info visit our website
+https://www.hashmonster.io
+
+Storgatan 24, SE-972 32 Luleå, Sweden
++46 (0)920-24 77 77
+support@hashmonster.io
