@@ -16,6 +16,21 @@
 
 `We are doing Crypto Mining Since 2013,Hashmonster Team are Experience and all Staffs are well Trained.`
 
+![sweden](https://www.hashmonster.io/images/bestplace.png)
+
+`Lulea, Sweden is ideal in terms of low-cost electricity and supply stability as well as its Northern climate that keeps equipment cool.`
+
+![hardware](https://www.hashmonster.io/images/hardware.png)
+
+`High Quality Efficient low-cost hardware and optimized propietary management hardware guarantees excellent scalability.`
+
+![solar](https://www.hashmonster.io/images/solarpanel.png)
+
+`Hashmonster is backed by Green Energy enabling us to pay just 2 cents per kWh increasing our efficiency and delivering more profits to our investors.`
+
+![reinvest](https://www.hashmonster.io/images/upgradee.png)
+
+`40 percent of net income will be reinvested into new equipment to keep Hashmonster as profitable as possible for Long Term.`
 
 See our Roadmap
 ![roadmap](https://www.hashmonster.io/images/roadtomoon.jpg)
